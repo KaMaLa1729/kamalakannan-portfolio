@@ -1,39 +1,106 @@
 # Kamalakannan A — Personal Portfolio
 
-A responsive, multi-page personal portfolio for an aspiring software developer.
+Welcome to my personal portfolio! I am an **Aspiring Software Developer** interested in building accessible, responsive, and user-friendly web applications.
 
-## Pages
-- `index.html` — Home and introduction
-- `about.html` — About and current learning focus
-- `skills.html` — Technical skills
-- `projects.html` — Selected projects
-- `contact.html` — Contact details and accessible contact form
+This repository contains my personal portfolio website, showcasing my background, technical skills, projects, and contact information.
 
-## Technologies
-HTML5, CSS3 and JavaScript.
+## 🌐 About the Project
 
-## Run locally
-Open `index.html` in a browser, or run a local server in this folder:
+The Personal Portfolio Website is a multi-page website developed using HTML5, CSS3, and JavaScript.
+
+It is designed to present my technical skills, learning journey, and projects in a professional format.
+
+## 📄 Website Pages
+
+| Page | Description |
+|---|---|
+| Home | Introduction and portfolio overview |
+| About | Personal introduction and learning focus |
+| Skills | Technical skills and technologies |
+| Projects | Selected projects |
+| Contact | Contact information and contact form |
+
+## 🛠️ Technologies Used
+
+- HTML5 — Semantic website structure
+- CSS3 — Styling and responsive layouts
+- JavaScript — Interactive functionality
+- Git — Version control
+- GitHub — Source code hosting
+
+## 💻 Technical Skills
+
+- Python
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+
+## 🚀 Projects
+
+Some of my selected projects:
+
+1. Receipt Expense Tracker
+2. AI Mystery Room
+3. MacroSnap
+
+## ♿ Accessibility Features
+
+This website follows accessibility-focused development practices:
+
+- Semantic HTML5 elements
+- Descriptive page titles
+- Skip navigation link
+- Keyboard-accessible navigation
+- Visible keyboard focus indicators
+- Properly labelled form fields
+- Active-page navigation indicators
+- Responsive design
+- Reduced-motion support
+
+## ⚙️ Run the Project Locally
+
+**Step 1:** Clone this repository.
+
+```bash
+git clone https://github.com/KaMaLa1729/kamalakannan-portfolio.git
+```
+
+**Step 2:** Open the project folder.
+
+```bash
+cd kamalakannan-portfolio
+```
+
+**Step 3:** Start a local server.
 
 ```bash
 python -m http.server 8000
 ```
 
-Visit `http://localhost:8000`.
+**Step 4:** Open this address in your browser.
 
-## Before publishing
-1. Review every project description and ensure it accurately reflects your work.
-2. Add real project demo URLs and repository links where available.
-3. Consider adding a resume PDF after preparing an up-to-date resume.
-4. The contact form uses a `mailto:` action, which depends on the visitor having an email application configured. For reliable delivery, connect a secure form backend or form service.
-5. Add a canonical URL and social preview image after deploying to your own domain.
-6. Run Lighthouse and test with keyboard navigation and a screen reader.
+```text
+http://localhost:8000
+```
 
-## Accessibility
-- Semantic landmarks and descriptive page titles.
-- Skip link and labelled main navigation.
-- `aria-current="page"` identifies the active page.
-- Native form labels, required fields and keyboard-visible focus.
-- Responsive layout and reduced-motion preference support.
+Alternatively, open `index.html` directly in your browser.
 
-A perfect Lighthouse score cannot be guaranteed by source code alone; results depend on the deployed site, assets, hosting, content and audit environment.
+## 📬 Contact
+
+- **GitHub:** https://github.com/KaMaLa1729
+- **LinkedIn:** https://www.linkedin.com/in/kamalakannan-a-44a65a333
+- **Email:** kamalakannana2007@gmail.com
+
+## 🎯 Career Objective
+
+My goal is to strengthen my programming and problem-solving skills, build practical software projects, and grow as a professional Software Developer.
+
+## 📜 License
+
+This project is created for personal portfolio and educational purposes.
+
+---
+
+**Thank you for visiting my portfolio!**
